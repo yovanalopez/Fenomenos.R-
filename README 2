@@ -1,8 +1,8 @@
 ---
- "Análisis estadístico de los fenómenos naturales atmosféricos en Colombia"
- "Trabajo de Estadística Inferencial — Probabilidad e Inferencia Estadística"
- "Integrantes del equipo: Duvan Estiben Granado Alzate, Yovana Patricia López Marín, Taylor Alonso Mosquera Dávila"
- "Universidad de Antioquia — Ingeniería Industrial Virtual — 2026-2"
+title: "Análisis estadístico de fenómenos naturales atmosféricos en Colombia"
+subtitle: "Trabajo de Estadística Inferencial — Probabilidad e Inferencia Estadística"
+author: "Integrantes: Duvan Estiben Granado Alzate_Yovana Patricia López Marín_Taylor Alonso Mosquera Dávila"
+date: "Universidad de Antioquia — Ingeniería Industrial — 2026-2"
 output:
   html_document:
     toc: true
