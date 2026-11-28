@@ -414,31 +414,31 @@ promedio 14.7 municipios.
 descriptivo (24.5 °C frente a 16.8 °C).
 - Actualizar este análisis con nuevos registros para mantener los valores de referencia al día.
 
-***Conclusiones  
-1. *El tipo de fenómeno determina la gravedad del impacto, no la zona geográfica.* Tanto la prueba de independencia 
+# Conclusiones  
+1. **El tipo de fenómeno determina la gravedad del impacto, no la zona geográfica.** Tanto la prueba de independencia 
 Chi-cuadrado entre zona y nivel de afectación (χ^2=9.67, p=0.1394) como la comparación específica entre zona costera y 
 urbana (z=1.57, p=0.1166) confirman que no existe evidencia estadística de que el nivel de afectación dependa del territorio
 . En contraste, las lluvias intensas generan una proporción de afectación alta significativamente mayor que las granizadas 
 (31.29% frente a 6.85%; z=4.05, p<0.0001), por lo que la gestión del riesgo debe priorizarse según la naturaleza del 
 fenómeno y no únicamente por ubicación.
-2. *La lluvia intensa es el evento más crítico para la operación logística.* Además de ser el fenómeno más frecuente 
+2. **La lluvia intensa es el evento más crítico para la operación logística.** Además de ser el fenómeno más frecuente 
 (32.7% de los registros) y el que mayor proporción de afectación alta produce, acumula en promedio más precipitación 
 que las tormentas eléctricas (106.5 mm frente a 95.1 mm; t=4.19, p<0.0001). Dado que la precipitación presenta una 
 correlación positiva fuerte con la duración del evento (r=0.76) y con el número de municipios afectados (r=0.75), 
 monitorear la lluvia acumulada funciona como el mejor indicador temprano para anticipar la magnitud de las interrupciones.
-3. *Los parámetros globales permiten dimensionar holguras y recursos base.* Se demostró estadísticamente que los eventos 
+3. **Los parámetros globales permiten dimensionar holguras y recursos base.** Se demostró estadísticamente que los eventos 
 duran en promedio más de 2.5 horas (media de 2.76 h; p<0.0001), que las granizadas representan menos del 20% de los casos 
 (16.2%; p=0.0226) y que tanto la temperatura media global (21 °C; p=0.2880) como la tasa general de afectación alta 
 (25%; p=0.4142) se mantienen consistentes con los valores de referencia. En términos operativos, esto implica planificar 
 rutas y turnos con márgenes superiores a 2.5 horas y dimensionar los recursos de emergencia asumiendo que aproximadamente 
 uno de cada cuatro eventos generará afectación alta.
-4. *Precaución en el modelado de eventos extremos.* Aunque la precipitación, la duración y la temperatura no muestran 
+4. **Precaución en el modelado de eventos extremos.** Aunque la precipitación, la duración y la temperatura no muestran 
 desviaciones significativas frente a la distribución normal según Anderson-Darling (p>0.05), la velocidad del viento 
 (p=0.0032) y el número de municipios afectados (p<0.0001) no siguen una distribución normal. Si bien el tamaño de muestra 
 (n=450) respalda la validez de las pruebas sobre medias mediante el teorema del límite central, para estimar 
 probabilidades de escenarios extremos de viento o de amplia cobertura territorial se deben evitar modelos basados en 
 la curva normal y recurrir a métodos no paramétricos o distribuciones de valores extremos.
-5. *Aporte para la Ingeniería Industrial.* Los resultados permiten pasar de una respuesta reactiva a una planificación 
+5. **Aporte para la Ingeniería Industrial.** Los resultados permiten pasar de una respuesta reactiva a una planificación 
 basada en evidencia: concentrar protocolos de contingencia (reprogramación de despachos, rutas alternas, protección de 
 inventarios y drenajes) ante alertas de lluvia intensa, mantener preparación homogénea entre zonas geográficas y ajustar 
 únicamente el manejo térmico de carga sensible cuando se opere entre zonas costeras (24.5 °C) y montañosas (16.8 °C).
